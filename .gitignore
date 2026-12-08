@@ -1,5 +1,9 @@
+# Build output — regenerated on every run, never committed.
 out/
 out2/
+# The sealed kit — downloaded per bounty, never pushed anywhere.
 kit/
+# The entry wallet — the private key lives only on this machine.
 makefun-keypair.json
+# Installed packages, if any tooling ever needs them.
 node_modules/
